@@ -1,0 +1,108 @@
+@charset "UTF-8";
+
+body{ font-family: "SamyangNeo", sans-serif; font-size: 1.6rem; line-height: 1.5; color: #000; }
+#wrap{ overflow-x: hidden; }/* 가로스크롤 방지 */
+
+.inner{ padding: 0 20px; max-width: 1400px; margin: 0 auto; }
+
+/* header */
+#header .inner { align-items: center; padding: 20px; font-family: "Pretendard",sans-serif; display: flex; justify-content: space-between; }
+#header .gnb{ display: flex; }
+#header .gnb > li > a { display: block; padding: 10px 40px;  font-weight: 600; font-size: 2rem; }
+#header .menu { display: none; border: 0; background: transparent/* 투명하게 */; cursor: pointer; }
+
+@media (max-width: 1000px) {
+    #header h1 img { width: 120px; }
+    #header .menu { display: block; }
+    #header .gnb { display: none; }
+}
+
+/* visual */
+.visual { position: relative; height: 800px; overflow: hidden; }
+.visual video{ width: 100%; height: 100%; object-fit: cover; }
+.visual .visual_txt{ font-size: 2rem; position: absolute; left: 0; top: 50%; transform: translateY(-50%); width: 100%; text-align: center; color: #fff; }
+.visual .visual_txt h2{ font-size: 2rem;   margin-bottom: 20px; }
+.visual .visual_txt h2 span{ color: #e4ff1a; }
+
+section h2 { font-size: 5rem; text-transform: uppercase; }
+section h3 { font-size: 3.5rem; font-weight: 400; text-transform: capitalize; }/* 공통사항은 묶어서 한번만 지정 */
+a.btn_more{ display: inline-block; background: url(../images/btn_more.svg) no-repeat right center; padding: 10px 45px 10px 0; }
+
+@media (max-width: 500px) {
+    .visual { height: 600px; }
+    .visual .visual_txt{ font-size: 16px; }
+    section h2{ font-size: 3.5px; }
+    section h3{ font-size: 2.5px; }
+}
+
+/* business */
+.business{ margin: 200px 0; }
+.business ul { color: #fff; display: grid; grid-template-columns: repeat(3,1fr); }
+.business ul li { position: relative; }
+.business ul li div{ position: absolute; left: 0; top: 0; width: 100%; text-align: center; top: 50%; transform: translateY(-50%); }
+.business ul li img{ width: 100%; }
+
+/* hover */
+.business ul li h3{ transition: all 0.5s; transform: translateY(40px); }
+.business ul li a.btn_more{ transition: all 0.5s 0.2s; opacity: 0; transform: translateY(40px); }
+
+.business ul li:hover h3{ transform: translateY(0); }
+.business ul li:hover a.btn_more{ opacity: 1; transform: translateY(0); }
+
+@media(max-width:950px) {
+    .business ul { grid-template-columns: 100%; }
+}
+@media(max-width:500px) {
+    .business ul li h3 { font-size: 25px; }
+}
+
+/* history */
+.history{ display: flex; justify-content: center; align-items: center; height: 500px; background: url(../images/history_bg.jpg) no-repeat center; color: #fff; text-align: center; }
+.history h2 { margin: 20px 0; }
+
+/* hover */
+.history h2 { transition: all 0.5s; transform: translateY(40px); }
+.history p { transition: all 0.5s 0.1s; transform: translateY(40px); }
+.history a.btn_more { transition: all 0.5s 0.2s; opacity: 0; transform: translateY(40px); }
+
+.history:hover h2 { transform: translateY(0); }
+.history:hover p { transform: translateY(0); }
+.history:hover a.btn_more { opacity: 1; transform: translateY(0); }
+
+
+@media (max-width:500px) {
+    /* .history h2{ font-size: /* 35px *//* calc(50px * 0.7); } */ /* 보기좋은 사이즈로 임의설정 or clac사용해서 비율맞춰주기 */
+    .history p { margin: 20px 0;}
+}
+
+/* company */
+.company{ margin: 200px 0; }
+.company .inner{ display: grid; grid-template-columns: 1fr 1fr; }
+.company .inner > div{ overflow: hidden; } /* 감싸는 박스인 div태그에 속성값 부여-박스밖을 벗어나지 않음 */
+.company .inner > div img{ transition: all 0.5s; width: 100%; }
+.company .inner > div:hover img{ transform: scale(1.2,1.2); }
+.company .inner > div { position: relative; }
+.company .inner > div .company_txt { position: absolute; left: 0; top: 0;  padding: 50px; color: #fff; }
+.company .inner > div .company_txt a.btn_more { transition: all 0.5s; opacity: 0; transform: translateY(40px); margin-top: 20px; }
+.company .inner > div:hover .company_txt a.btn_more { opacity: 1; transform: translateY(0); }
+
+@media (max-width: 900px) {
+    .company{ margin: 100px 0; }
+    .company .inner{ grid-template-columns: 1fr; }
+}
+
+@media (max-width: 550px) {
+    .company .inner > div .company_txt { padding: 30px; }
+
+}
+
+
+#footer{ font-family: "Pretendard",sans-serif; background: #26247b; padding: 100px 0; text-align: center; color: #fff; }
+#footer .footer_link { margin: 40px 0; }
+#footer .footer_link a{ padding: 0 8px; }
+#footer .copy{ opacity: 0.5; }
+
+@media (max-width:550px) {
+    #footer { font-size: 1.4rem; padding: 70px 0; }
+}
+

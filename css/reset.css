@@ -1,0 +1,12 @@
+@charset "UTF-8";
+
+/* rem 기준크기 62.5% = 10px */
+/* 계산공식: 50/10=5rem(css적용) */
+html { font-size: 62.5%; }
+*{ margin: 0; padding: 0; box-sizing: border-box; }
+ul,ol{ list-style: none; }
+a{ text-decoration: none; color: inherit; }
+img{ vertical-align: middle; }
+address{ font-style: normal; }
+table{ border-collapse: collapse; width: 100%; }
+caption{ display: none; }
